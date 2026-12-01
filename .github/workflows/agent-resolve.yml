@@ -79,7 +79,7 @@ jobs:
 
       - name: Resolve selected issue and open pull request
         if: steps.gate.outputs.proceed == 'true' && env.HAS_KEY == 'true'
-        uses: anthropics/claude-code-action@469588f42e6b1e94cd14ad09dccfeaec772ce0fd # v1.0.280
+        uses: anthropics/claude-code-action@eb56b6666facdbd501035f4a0269d8caee2e7a8b # v1.0.289
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           prompt: |
