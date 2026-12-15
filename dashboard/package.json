@@ -22,15 +22,15 @@
     "build:action": "node scripts/build-action.ts"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/postcss": "^4.3.2",
-    "@types/node": "^26.1.1",
-    "oxlint": "^1.95.0",
-    "postcss": "^8.5.25",
-    "prettier": "^3.9.10",
+    "@types/node": "^26.6.11",
+    "oxlint": "^1.97.0",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.2",
     "typescript": "^7.0.2",
-    "vite": "^8.1.6"
+    "vite": "^8.4.1"
   },
   "license": "MIT",
   "private": true,
