@@ -12,9 +12,9 @@
     "lint": "prettier --check tracker action.yml"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "prettier": "^3.6.0",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
   },
   "license": "MIT"
 }
